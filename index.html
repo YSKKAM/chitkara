@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMOS Aurora Smart Lamp - Light that listens to your mood</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <span class="logo-icon">✨</span>
+                    <span class="logo-text">LUMOS Aurora</span>
+                </div>
+                <nav class="nav-menu">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#features" class="nav-link">Features</a>
+                    <a href="#colors" class="nav-link">Colors</a>
+                    <a href="#pricing" class="nav-link">Pricing</a>
+                    <a href="#testimonials" class="nav-link">Reviews</a>
+                    <a href="#faq" class="nav-link">FAQ</a>
+                </nav>
+                <a href="#pricing" class="nav-cta">Pre-order</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Light that listens to your mood</h1>
+                    <p class="hero-subtitle">Experience intelligent illumination that adapts to your emotions, rhythm, and lifestyle with the Aurora Smart Lamp</p>
+                    <button class="cta-button">Discover Aurora</button>
+                </div>
+                <div class="hero-image">
+                    <div class="lamp-glow"></div>
+                    <div class="lamp-container">
+                        <svg viewBox="0 0 200 300" class="lamp-svg" id="lampSvg">
+                            <defs>
+                                <linearGradient id="lampGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#c9a9e9;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#ffcccb;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <ellipse cx="100" cy="80" rx="60" ry="15" fill="url(#lampGradient)" opacity="0.3"/>
+                            <path d="M 60 80 Q 60 150 80 200 L 120 200 Q 140 150 140 80 Z" fill="url(#lampGradient)" opacity="0.9"/>
+                            <rect x="75" y="200" width="50" height="10" rx="5" fill="#d4b5e8"/>
+                            <rect x="85" y="210" width="30" height="40" rx="8" fill="#e8d5f2"/>
+                            <circle cx="100" cy="235" r="3" fill="#c9a9e9"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Designed for your comfort</h2>
+            <p class="section-subtitle">Every feature crafted with care and attention to detail</p>
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">☀️</div>
+                    <h3 class="feature-title">Auto Brightness</h3>
+                    <p class="feature-description">Intelligent sensors detect ambient light and adjust brightness automatically for optimal comfort throughout the day</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">🌈</div>
+                    <h3 class="feature-title">7 Color Modes</h3>
+                    <p class="feature-description">Choose from seven carefully curated color palettes designed to match your mood, activity, and time of day</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">🌙</div>
+                    <h3 class="feature-title">Sleep Timer</h3>
+                    <p class="feature-description">Gradual dimming feature helps you drift into peaceful sleep while automatically turning off when you rest</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">USB-C Fast Charge</h3>
+                    <p class="feature-description">Modern USB-C charging provides 12 hours of continuous use with just 2 hours of charging time</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="colors" class="color-mood">
+        <div class="container">
+            <h2 class="section-title">Find your perfect mood</h2>
+            <p class="section-subtitle">Explore our collection of seven harmonious color modes</p>
+            <div class="color-display">
+                <div class="lamp-preview">
+                    <div class="lamp-light" id="lampLight"></div>
+                </div>
+                <div class="color-info">
+                    <h3 class="color-name" id="colorName">Lavender Dreams</h3>
+                    <p class="color-desc" id="colorDesc">Perfect for relaxation and meditation</p>
+                </div>
+            </div>
+            <div class="color-slider">
+                <div class="color-options">
+                    <button class="color-btn active" data-color="lavender" data-name="Lavender Dreams" data-desc="Perfect for relaxation and meditation"></button>
+                    <button class="color-btn" data-color="peach" data-name="Peachy Sunset" data-desc="Warm and cozy evening ambiance"></button>
+                    <button class="color-btn" data-color="mint" data-name="Mint Fresh" data-desc="Energizing and refreshing workspace"></button>
+                    <button class="color-btn" data-color="rose" data-name="Rose Glow" data-desc="Romantic and gentle atmosphere"></button>
+                    <button class="color-btn" data-color="sky" data-name="Sky Blue" data-desc="Calm and focused productivity"></button>
+                    <button class="color-btn" data-color="honey" data-name="Honey Gold" data-desc="Warm reading and comfort"></button>
+                    <button class="color-btn" data-color="cream" data-name="Cream White" data-desc="Natural daylight simulation"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Simple, transparent pricing</h2>
+            <p class="section-subtitle">Limited pre-order offer available now</p>
+            <div class="pricing-wrapper">
+                <article class="pricing-card">
+                    <div class="pricing-badge">Early Bird Special</div>
+                    <h3 class="pricing-name">LUMOS Aurora</h3>
+                    <div class="pricing-amount">
+                        <span class="price-currency">$</span>
+                        <span class="price-value">89</span>
+                        <span class="price-period">.99</span>
+                    </div>
+                    <p class="pricing-save">Save $30 off retail price</p>
+                    <ul class="pricing-features">
+                        <li>✓ Free worldwide shipping</li>
+                        <li>✓ 2-year warranty included</li>
+                        <li>✓ 30-day money back guarantee</li>
+                        <li>✓ USB-C cable included</li>
+                        <li>✓ Exclusive color modes</li>
+                    </ul>
+                    <button class="pricing-cta">Pre-order Now</button>
+                    <p class="pricing-note">Ships in December 2025</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Loved by early users</h2>
+            <p class="section-subtitle">Hear what our beta testers have to say</p>
+            <div class="testimonials-grid">
+                <article class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"The Aurora lamp has transformed my bedtime routine. The gradual dimming feature is absolutely magical. I fall asleep faster and wake up more refreshed."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #c9a9e9, #ffb6c1);">
+                            <span>SM</span>
+                        </div>
+                        <div class="author-info">
+                            <h4 class="author-name">Sarah Mitchell</h4>
+                            <p class="author-role">Yoga Instructor</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"As a designer, I appreciate beautiful products. The Aurora isn't just functional – it's a piece of art. The color modes are perfectly calibrated and soothing."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #ffcccb, #ffd4a3);">
+                            <span>DC</span>
+                        </div>
+                        <div class="author-info">
+                            <h4 class="author-name">David Chen</h4>
+                            <p class="author-role">Product Designer</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"I work late nights and the auto-brightness feature is a game changer. My eyes feel less strained, and the USB-C charging means I never run out of battery."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #b8e6e1, #c9a9e9);">
+                            <span>EP</span>
+                        </div>
+                        <div class="author-info">
+                            <h4 class="author-name">Emma Patel</h4>
+                            <p class="author-role">Software Engineer</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently asked questions</h2>
+            <p class="section-subtitle">Everything you need to know about Aurora</p>
+            <div class="faq-list">
+                <article class="faq-item">
+                    <button class="faq-question">
+                        <span>How long does the battery last on a full charge?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>The Aurora Smart Lamp provides up to 12 hours of continuous use on a full charge. With normal use (4-6 hours per day), you can expect 2-3 days between charges. The intelligent power management system optimizes battery life based on your usage patterns.</p>
+                    </div>
+                </article>
+                <article class="faq-item">
+                    <button class="faq-question">
+                        <span>Can I control the lamp with my smartphone?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! The Aurora lamp connects via Bluetooth to both iOS and Android devices. The free companion app allows you to customize color modes, set schedules, adjust brightness levels, and even sync with your calendar for automatic mood lighting.</p>
+                    </div>
+                </article>
+                <article class="faq-item">
+                    <button class="faq-question">
+                        <span>What's included in the warranty?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Every Aurora lamp comes with a comprehensive 2-year warranty covering all manufacturing defects, battery issues, and electronic components. We also offer a 30-day money-back guarantee if you're not completely satisfied with your purchase.</p>
+                    </div>
+                </article>
+                <article class="faq-item">
+                    <button class="faq-question">
+                        <span>Is the lamp safe to use around children?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely! The Aurora is designed with safety in mind. It uses low-voltage LEDs that never get hot to the touch, features a stable weighted base to prevent tipping, and is made from non-toxic, BPA-free materials. It's perfectly safe for nurseries and children's rooms.</p>
+                    </div>
+                </article>
+                <article class="faq-item">
+                    <button class="faq-question">
+                        <span>When will my pre-order ship?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Pre-orders placed now are scheduled to ship in December 2025. We'll send you regular updates about your order status, and you'll receive a tracking number as soon as your Aurora ships. Free worldwide shipping is included with all pre-orders.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-icon">✨</span>
+                        <span class="logo-text">LUMOS Aurora</span>
+                    </div>
+                    <p class="footer-tagline">Light that listens to your mood</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Product</h4>
+                        <a href="#features">Features</a>
+                        <a href="#colors">Color Modes</a>
+                        <a href="#pricing">Pricing</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Support</h4>
+                        <a href="#faq">FAQ</a>
+                        <a href="#">Contact Us</a>
+                        <a href="#">Warranty</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Company</h4>
+                        <a href="#">About Us</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Pinterest">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 LUMOS Aurora. All rights reserved. Made with care and creativity.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
